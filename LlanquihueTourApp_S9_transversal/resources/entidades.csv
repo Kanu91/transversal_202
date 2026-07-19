@@ -1,0 +1,10 @@
+# Formato CLIENTE/GUIA/COLABORADOR:
+# TIPO;RUT;NOMBRE;TELEFONO;CORREO;CALLE;NUMERO;COMUNA;REGION;DATO_ESPECIFICO_1;DATO_ESPECIFICO_2
+CLIENTE;12.345.678-5;María González;+56 9 1111 2222;maria.gonzalez@email.com;Calle Los Volcanes;125;Llanquihue;Región de Los Lagos;Ruta gastronómica;4
+CLIENTE;15.987.654-3;Carlos Muñoz;+56 9 3333 4444;carlos.munoz@email.com;Avenida Costanera;450;Puerto Varas;Región de Los Lagos;Paseo lacustre;2
+GUIA;10.222.333-0;Ana Soto;+56 9 5555 6666;ana.soto@llanquihuetour.cl;Camino al Lago;88;Frutillar;Región de Los Lagos;Excursiones culturales;8
+COLABORADOR;17.456.321-7;Pedro Rojas;+56 9 7777 8888;pedro.rojas@transportespatagonia.cl;Ruta 5 Sur;1020;Puerto Montt;Región de Los Lagos;Transportes Patagonia;Traslado de pasajeros
+# Formato VEHICULO:
+# VEHICULO;PATENTE;MARCA;MODELO;ANIO;CAPACIDAD;TIPO;DISPONIBLE
+VEHICULO;ABCD12;Mercedes-Benz;Sprinter;2022;16;Van turística;true
+VEHICULO;KLPD34;Hyundai;H1;2019;10;Minibús;true

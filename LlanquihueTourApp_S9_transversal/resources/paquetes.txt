@@ -1,0 +1,9 @@
+# PAQUETE;CODIGO;NOMBRE;DESCRIPCION;DESTINO;DURACION_HORAS;PRECIO_PERSONA;CUPO;RUT_GUIA;PATENTE;RUT_PROVEEDOR;ACTIVO
+PAQUETE;PKT001;Sabores del Lago;Recorrido por productores locales y gastronomía típica;Llanquihue y Frutillar;8;45990;12;10.222.333-0;ABCD12;17.456.321-7;true
+ACTIVIDAD;PKT001;ACT001;Encuentro en oficina Llanquihue Tour;08:30;30;Coordinación de operaciones
+ACTIVIDAD;PKT001;ACT002;Visita a productores locales;09:30;150;Ana Soto
+ACTIVIDAD;PKT001;ACT003;Almuerzo gastronómico;13:00;90;Sabores de Llanquihue
+PAQUETE;PKT002;Lagos y Volcanes;Paseo lacustre y recorrido cultural por Puerto Varas;Puerto Varas;6;38990;10;10.222.333-0;KLPD34;17.456.321-7;true
+ACTIVIDAD;PKT002;ACT004;Salida desde Llanquihue;09:00;45;Transportes Patagonia
+ACTIVIDAD;PKT002;ACT005;Paseo lacustre;10:00;120;Ana Soto
+ACTIVIDAD;PKT002;ACT006;Ruta cultural urbana;13:00;120;Ana Soto
